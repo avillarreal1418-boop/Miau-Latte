@@ -1,0 +1,154 @@
+/* Estilos generales de la página de React. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff8f0;
+  color: #4a3b32;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.pagina-menu {
+  min-height: 100vh;
+}
+
+/* Encabezado principal de la cafetería. */
+.encabezado {
+  padding: 55px 20px;
+  text-align: center;
+  background: #f3dfc8;
+}
+
+.subtitulo {
+  margin-bottom: 10px;
+  color: #8b5e3c;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.encabezado h1 {
+  margin: 0;
+  font-size: clamp(36px, 6vw, 54px);
+  font-weight: 800;
+}
+
+.encabezado > p:last-child {
+  margin-bottom: 0;
+}
+
+/* Sección que contiene las tarjetas del menú. */
+.seccion-menu {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 40px 0 55px;
+}
+
+.seccion-menu h2 {
+  margin-bottom: 8px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.descripcion-menu {
+  margin-bottom: 30px;
+  text-align: center;
+  color: #76665b;
+}
+
+/* Distribución adaptable a celulares y computadoras. */
+.rejilla-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+/* Tarjeta individual de cada producto. */
+.tarjeta-producto {
+  overflow: hidden;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgb(74 59 50 / 10%);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgb(74 59 50 / 16%);
+}
+
+.imagen-producto {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background: #f3dfc8;
+}
+
+.contenido-tarjeta {
+  padding: 20px;
+}
+
+.categoria {
+  color: #8b5e3c;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.contenido-tarjeta h3 {
+  margin: 10px 0;
+  font-size: 21px;
+}
+
+.contenido-tarjeta > p {
+  min-height: 42px;
+  color: #76665b;
+  line-height: 1.5;
+}
+
+.pie-tarjeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.precio {
+  color: #8b5e3c;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.detalle {
+  color: #8b5e3c;
+  font-size: 12px;
+}
+
+/* Pie de página. */
+.pie-pagina {
+  padding: 22px;
+  background: #4a3b32;
+  color: #ffffff;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Ajustes para pantallas pequeñas. */
+@media (max-width: 480px) {
+  .encabezado {
+    padding: 40px 16px;
+  }
+
+  .seccion-menu {
+    width: 90%;
+  }
+
+  .rejilla-productos {
+    grid-template-columns: 1fr;
+  }
+}
